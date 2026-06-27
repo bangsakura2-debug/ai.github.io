@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT AWALL CORP IN SUN | ACISku</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --midnight: #0F172A;
+            --slate-light: #1E293B;
+            --gold: #D4AF37;
+            --gold-glow: rgba(212, 175, 55, 0.15);
+            --white: #FFFFFF;
+            --bg-soft: #F8FAFC;
+            --text-muted: #64748B;
+            --accent-blue: #3B82F6;
+        }
+
+        * { 
+            margin: 0; 
+            padding: 0; 
+            box-sizing: border-box; 
+            font-family: 'Plus Jakarta Sans', sans-serif; 
+        }
+        
+        body { 
+            background-color: var(--bg-soft); 
+            color: var(--midnight); 
+            line-height: 1.6; 
+            overflow-x: hidden; 
+        }
+        
+        /* Premium Background Grid Pattern */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background-image: 
+                linear-gradient(rgba(15, 23, 42, 0.015) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(15, 23, 42, 0.015) 1px, transparent 1px);
+            background-size: 40px 40px;
+            z-index: -1;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Modern Clean Navigation Bar */
+        .navbar {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            padding: 18px 0;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: flex-start;
+            align-items: center;
+        }
+
+        .nav-logo {
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--midnight);
+            letter-spacing: -0.5px;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-logo span {
+            color: var(--gold);
+        }
+
+        /* Hero / Profile Section Redesign */
+        .hero-section { 
+            padding: 140px 0 100px; 
+            text-align: center;
+            position: relative;
+        }
+        
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            color: var(--midnight);
+            letter-spacing: -1px;
+        }
+
+        .hero-section h1 span {
+            background: linear-gradient(135deg, var(--midnight) 0%, #334155 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .hero-section p {
+            color: var(--text-muted);
+            font-size: 1.25rem;
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        /* Features/Services Section */
+        .services-section { 
+            padding: 60px 0 100px; 
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-size: 2.25rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+        
+        .services-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); 
+            gap: 32px; 
+        }
+        
+        .service-card { 
+            background: var(--white); 
+            border-radius: 24px; 
+            overflow: hidden; 
+            border: 1px solid #E2E8F0;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border-color: #CBD5E1;
+        }
+        
+        .card-icon-area {
+            padding: 40px 40px 20px;
+        }
+
+        .icon-wrapper {
+            width: 70px;
+            height: 70px;
+            background: var(--bg-soft);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--midnight);
+            transition: all 0.3s ease;
+            border: 1px solid #E2E8F0;
+        }
+
+        .service-card:hover .icon-wrapper {
+            background: var(--midnight);
+            color: var(--white);
+            transform: scale(1.05);
+        }
+        
+        .card-body { 
+            padding: 0 40px 40px; 
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        .card-body h3 {
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+            font-weight: 700;
+            color: var(--midnight);
+        }
+        
+        .card-body p {
+            color: var(--text-muted);
+            font-size: 1rem;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+
+        .btn-hint {
+            display: block; 
+            font-size: 0.75rem; 
+            margin-bottom: 8px; 
+            color: var(--accent-blue); 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 1.5px;
+        }
+
+        /* Bottom CTA Section */
+        .cta-section { 
+            padding: 40px 0 120px; 
+        }
+
+        .cta-wrapper {
+            background: linear-gradient(135deg, var(--midnight) 0%, var(--slate-light) 100%);
+            padding: 80px 40px;
+            border-radius: 32px;
+            box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.3);
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        /* Decorative Vector Blur Shapes for Modern Look */
+        .cta-wrapper::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 300px;
+            height: 300px;
+            background: rgba(214, 175, 55, 0.08);
+            border-radius: 50%;
+            filter: blur(40px);
+        }
+
+        .cta-wrapper h3 {
+            color: var(--white);
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        .cta-wrapper p {
+            color: #94A3B8;
+            font-size: 1.15rem;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Buttons Styling */
+        .btn { 
+            display: inline-flex; 
+            align-items: center; 
+            gap: 10px; 
+            padding: 16px 32px; 
+            border-radius: 12px; 
+            font-weight: 700; 
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+            text-decoration: none;
+            justify-content: center;
+            border: none;
+        }
+        
+        .btn-gold { 
+            background-color: var(--gold); 
+            color: var(--white); 
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.3);
+        }
+        .btn-gold:hover { 
+            opacity: 0.95; 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.4);
+        }
+
+        .btn-card-action {
+            width: 100%;
+            padding: 14px 24px;
+            border-radius: 10px;
+            font-size: 0.95rem;
+        }
+        
+        .btn-wa { background-color: #25D366; color: var(--white); box-shadow: 0 4px 12px rgba(37, 211, 102, 0.2); }
+        .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(37, 211, 102, 0.3); }
+
+        .btn-danger { background-color: #EF4444; color: var(--white); box-shadow: 0 4px 12px rgba(239, 68, 68, 0.2); }
+        .btn-danger:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(239, 68, 68, 0.3); }
+
+        /* Footer Redesign */
+        footer { 
+            background-color: var(--midnight); 
+            color: #94A3B8; 
+            padding: 80px 0 40px; 
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr;
+            gap: 60px;
+            align-items: flex-start;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+
+        .footer-brand h2 {
+            font-size: 1.8rem;
+            color: var(--white);
+            margin-bottom: 16px;
+            font-weight: 800;
+        }
+
+        .footer-brand h2 span {
+            color: var(--gold);
+        }
+
+        .footer-brand p {
+            color: #64748B;
+            max-width: 400px;
+        }
+
+        .footer-info {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        
+        .footer-info p {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: #CBD5E1;
+            line-height: 1.5;
+        }
+        
+        .footer-info i {
+            margin-top: 4px;
+            color: var(--gold);
+            font-size: 1.1rem;
+        }
+
+        .copyright-area {
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 30px;
+            text-align: center;
+            font-size: 0.85rem;
+            color: #64748B;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-section h1 { font-size: 2.8rem; }
+            .footer-grid { grid-template-columns: 1fr; gap: 40px; text-align: center; }
+            .footer-brand p { margin: 0 auto; }
+            .footer-info { align-items: center; }
+            .footer-info p { justify-content: center; text-align: center; }
+        }
+
+        @media (max-width: 768px) {
+            .hero-section { padding: 100px 0 60px; }
+            .hero-section h1 { font-size: 2.25rem; }
+            .hero-section p { font-size: 1.1rem; }
+            .services-grid { gap: 24px; }
+            .card-icon-area { padding: 30px 30px 15px; }
+            .card-body { padding: 0 30px 30px; }
+            .btn { width: 100%; }
+            .cta-wrapper { padding: 50px 24px; }
+            .cta-wrapper h3 { font-size: 1.85rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Modern Clean Navigation Bar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="nav-logo">ACIS<span>ku</span></a>
+        </div>
+    </nav>
+
+    <!-- Hero / Profile Section -->
+    <header class="hero-section">
+        <div class="container">
+            <h1><span>Layanan Produk &<br>Jasa Digital Profesional</span></h1>
+            <p>Dapatkan solusi produk bermutu tinggi dan pengerjaan layanan digital terintegrasi dengan jaminan transaksi aman, cepat, dan transparan.</p>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Layanan Ekosistem Kami</h2>
+                <p>Kombinasi efisiensi teknologi dan komitmen pelayanan terbaik untuk Anda</p>
+            </div>
+            
+            <div class="services-grid">
+                
+                <!-- Card 1 -->
+                <div class="service-card">
+                    <div class="card-icon-area">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <h3>Kualitas Terjamin</h3>
+                            <p>Kami menerapkan standarisasi mutu produk yang ketat sebagai jaminan kepuasan utama dalam setiap pengalaman berbelanja Anda.</p>
+                        </div>
+                        <div>
+                            <span class="btn-hint">Platform Belanja</span>
+                            <a href="https://berikhtiar.com/awallcorp.aaa" target="_blank" class="btn btn-gold btn-card-action"><i class="fas fa-shopping-bag"></i> Masuk Toko Online</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="service-card">
+                    <div class="card-icon-area">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <h3>Kemudahan Akses</h3>
+                            <p>Nikmati sistem integrasi transaksi digital terpadu yang dirancang khusus untuk keamanan, transparansi, dan kecepatan akses.</p>
+                        </div>
+                        <div>
+                            <span class="btn-hint">Solusi Tekno</span>
+                            <a href="https://acisku.olshopku.com" target="_blank" class="btn btn-gold btn-card-action" style="background-color: var(--slate-light);"><i class="fas fa-laptop-code"></i> Lihat Jasa Digital</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="service-card">
+                    <div class="card-icon-area">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                    </div>
+                    <div class="card-body">
+                        <div>
+                            <h3>Pelayanan Prima</h3>
+                            <p>Tim kami berdedikasi untuk memberikan respons cepat, solusi tepat, dan layanan profesional untuk menangani setiap kebutuhan Anda.</p>
+                        </div>
+                        <div>
+                            <span class="btn-hint">Kontak Langsung</span>
+                            <a href="https://wa.me/6283853321999" target="_blank" class="btn btn-wa btn-card-action"><i class="fab fa-whatsapp"></i> Hubungi via WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-wrapper">
+                <h3>Mengenal Lebih Dekat Kami</h3>
+                <p>Temukan informasi legalitas resmi perusahaan, visi misi korporasi, serta portofolio pengerjaan digital secara komprehensif.</p>
+                <div class="action-buttons">
+                    <a href="https://bangsakura2-debug.github.io/aaa.github.io/" target="_blank" class="btn btn-danger"><i class="fas fa-link"></i> Lihat Profil Perusahaan</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>ACIS<span>ku</span></h2>
+                    <!-- Deskripsi paragraf di sini telah dihapus agar tampilan lebih bersih -->
+                </div>
+                <div class="footer-info">
+                    <p>
+                        <i class="fas fa-envelope"></i> awallcorpinsun@gmail.com
+                    </p>
+                    <p>
+                        <i class="fas fa-map-marker-alt"></i> Jl. Kamurang 2 Kasturi, Kec. Kuningan, Kab. Kuningan, JAWA BARAT
+                    </p>
+                </div>
+            </div>
+            <div class="copyright-area">
+                ©2018 PT AWALL CORP IN SUN. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
